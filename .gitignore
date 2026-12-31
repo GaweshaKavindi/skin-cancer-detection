@@ -1,0 +1,28 @@
+
+# Raw datasets
+**/data/raw/
+**/data/external/
+
+# Python and Jupyter
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+
+# Large files and generated outputs
+*.npy
+*.npz
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+*.pkl
+*.joblib
+*.zip
+*.tar.gz
+**/results/logs/
